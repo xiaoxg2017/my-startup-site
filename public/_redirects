@@ -1,0 +1,15 @@
+# Old URLs -> current pages (301 = permanent)
+/generic.html                 /led-video-wall-support/      301
+/generic                      /led-video-wall-support/      301
+/elements.html                /led-video-wall-support/      301
+/elements                     /led-video-wall-support/      301
+
+# Rental services discontinued December 2026
+/led-video-wall-rental/       /led-video-wall-support/      301
+/led-video-wall-rental        /led-video-wall-support/      301
+/event-equipment-rental/      /                             301
+/event-equipment-rental       /                             301
+/mobile-stage-rental/         /                             301
+/mobile-stage-rental          /                             301
+/truss-crank-lift-rental/     /                             301
+/truss-crank-lift-rental      /                             301
